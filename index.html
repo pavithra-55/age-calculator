@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculation</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+            *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #ebf2fa;
+        }
+        .card {
+            width: 350px;
+            border-radius: 20px;
+            box-shadow: 5px 5px 0 0 black;
+        }
+    </style>
+</head>
+<body class="container p-3">
+
+    
+        <div class="card shadow p-4" >
+        <h2 class="mb-4 text-center">Age Calculator</h2>
+            <form action="#" class="card-body p-lg-3" id="ageCal">
+                <div class="mb-3">
+                    <label for="name" class="form-label">Name</label>
+                    <input type="text" name="name" id="name" class="form-control">
+                </div>
+                <div class="mb-3">
+                    <label for="date" class="form-label">DOB</label>
+                    <input type="date" name="date" id="date" class="form-control">
+                </div>
+                <button class="btn btn-primary w-100" type="submit" id="ageFinder">Find Age</button>
+            </form>
+            
+            <p id="inputTag" class="mt-3 text-center"></p>
+
+        </div>
+    
+
+    <script src="script/age.js"></script>
+</body>
+</html>
